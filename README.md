@@ -2,6 +2,8 @@
 
 本仓库是基于 [sing-box](https://github.com/SagerNet/sing-box) **1.14.8** 的实验分支，代号 `zx279133`，聚焦**低内存 ARM64 嵌入式设备（ZTE ONU/路由）上的 QUIC 流发送路径（TX）arena 分配与缓冲租约优化**。版本串：`1.14.8-zte-stream-tx-arena`。
 
+**预编译二进制**：[Releases](https://github.com/lecheng2018/sing-box-zte/releases/tag/v1.14.8-zte-stream-tx-arena) —— 提供未压缩版（推荐，运行内存最优）与 UPX 压缩版（下载省 78%，但低内存设备慎用，详见 release 说明）。
+
 > 上游说明保留在下方；本分支为研究/基准用途的实验实现。
 
 ## 相对上游的主要改动
